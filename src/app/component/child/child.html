@@ -1,0 +1,11 @@
+<h3>Child Component-1</h3>
+<p><strong>Title from parent:</strong> {{ title }}</p>
+
+
+<h3>Child Component-2</h3>
+<input [(ngModel)]="message" placeholder="Type a message..." />
+<button (click)="send()" [disabled]="!message.trim()">Send to Parent</button>
+
+
+<h3>Child Component-3</h3>
+<p><strong>Username from SharedService:</strong> {{ username$ | async }}</p>

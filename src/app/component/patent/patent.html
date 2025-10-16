@@ -1,0 +1,18 @@
+<h2>Parent Component Task-1</h2>
+
+
+<div class="card" style="padding:1rem; margin-bottom:1rem;">
+    <label>
+        Title:
+        <input [(ngModel)]="title" placeholder="Enter title" />
+    </label>
+</div>
+<app-child [title]="title"></app-child>
+
+
+<h2>Parent Component Task-2</h2>
+
+<p><strong> message from child:</strong> {{ lastMessage || '—' }}</p>
+
+<app-child (messageSubmit)="onChildMessage($event)"></app-child>
+
